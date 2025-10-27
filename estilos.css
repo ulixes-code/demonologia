@@ -1,0 +1,83 @@
+/* --- Estilos generales --- */
+body {
+  background: #0b0b10;
+  color: #f2f2f2;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Encabezado --- */
+header {
+  background: #1a1a2e;
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  color: #e94560;
+  margin: 0;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav li {
+  display: inline-block;
+  margin: 10px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #e94560;
+}
+
+/* --- Sección de introducción --- */
+.intro {
+  width: 800px;
+  margin: 30px auto;
+  text-align: center;
+  background: #161623;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* --- Galería de demonios con transforms --- */
+.galeria {
+  width: 800px;
+  margin: 20px auto;
+}
+.demonio {
+  background: #221a2e;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.5s;
+}
+.demonio:hover {
+  box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+/* 4 transformaciones */
+.translate:hover { transform: translateX(20px); }
+.rotate:hover { transform: rotate(10deg); }
+.scale:hover { transform: scale(1.2); }
+.skew:hover { transform: skew(10deg, 5deg); }
+
+/* --- Pie de página --- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: #999;
+  font-size: 14px;
+}
+
+/* --- Media Query --- */
+@media (max-width: 780px) {
+  .intro, .galeria {
+    width: 95%;
+  }
+}
